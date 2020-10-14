@@ -1,5 +1,6 @@
 # [open_plan] Meeting for website
 Date 2020-10-07
+
 Participants: Catherina, Bryan, Andra
 
 ## Proposition from Bryan
@@ -31,3 +32,5 @@ Details of the tool, included in what project, for how long, goals of the tools,
 Presents highlights and link to Github and RDT --> looking at one EC and not connection between EC
 ### About us
 Logos and explenation with role of every stakeholder (?) and small text with funding etc.
+
+![whiteboard notes](https://ibb.co/6YDc1P2)
