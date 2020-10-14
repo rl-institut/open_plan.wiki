@@ -34,3 +34,4 @@ Presents highlights and link to Github and RDT --> looking at one EC and not con
 Logos and explenation with role of every stakeholder (?) and small text with funding etc.
 
 ![whiteboard notes](https://ibb.co/6YDc1P2)
+https://ibb.co/6YDc1P2
