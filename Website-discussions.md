@@ -4,7 +4,7 @@ Date 2020-10-07
 Participants: Catherina, Bryan, Andra
 
 ## Discussion on white board (see picture)
-Split in 5 parts.
+Split in 6 parts.
 
 ### Hero
 Heading with keywords + subheading (optional) + visual (more to give a feeling to the user and align with the heading than to describe the tool precisely) + button linking to description section (optional)
@@ -12,7 +12,7 @@ key words: planning; energy cell; cellular perspective; energy systems;
 
 ### Energy Cell
 Ground concept definition, what is an energy cell, from where comes this concept;
-+ image describing what EC are
+& image describing what EC are
 
 ### Description
 Details of the tool, included in what project, for how long, goals of the tools, building on existing tools;
