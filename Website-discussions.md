@@ -1,35 +1,30 @@
-# [open_plan] Meeting for website
+# [open_plan] 1st Meeting for website
 Date 2020-10-07
 
 Participants: Catherina, Bryan, Andra
 
-## Proposition from Bryan
-Website split in 4 parts
-
-### 1. Hero
-top bar "hero" first thing you see when arriving on the website
-has a heading and a subheading (combination of text and image) very brief 
-
-### 2. features
-showing main features of the tool
-
-### 3. Description
-longer description and stakeholders
-
-### 4. Collaborate
-Collaborate with us
-
 ## Discussion on white board (see picture)
 Split in 5 parts.
+
 ### Hero
-Hero: Headline with keywords and a graphic maybe
+Heading with keywords + subheading (optional) + visual (more to give a feeling to the user and align with the heading than to describe the tool precisely) + button linking to description section (optional)
 key words: planning; energy cell; cellular perspective; energy systems;
+
 ### Energy Cell
-Ground concept definition, What is an energy cell, why from where comes this concept
+Ground concept definition, what is an energy cell, from where comes this concept;
++ image describing what EC are
+
 ### Description
-Details of the tool, included in what project, for how long, goals of the tools, building on existing tools, explain why tool is not there yet (under dev), 
-### Tool
-Presents highlights and link to Github and RDT --> looking at one EC and not connection between EC
+Details of the tool, included in what project, for how long, goals of the tools, building on existing tools;
+Can be divided into the desired number of parts depending on the content.
+
+### Tool under development
+link to Github and RDT 
+
+### Tool features
+Presents highlights and explain basic concept
+(the tool is looking at one Energy Cell and not the connection between Energy Cells)
+
 ### About us
 Logos and explenation with role of every stakeholder (?) and small text with funding etc.
 
